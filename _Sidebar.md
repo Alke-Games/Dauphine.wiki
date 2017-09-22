@@ -1,7 +1,7 @@
-* [Home](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki)
+* [Home](https://github.com/Alke-Games/Dauphine/wiki)
 ***
 
 ## Style Sheet
-* [C and C++](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet)
+* [C and C++](https://github.com/Alke-Games/Dauphine/wiki/Style-Sheet)
 > **Sprints**
-* [Sprint 0](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Sprint-0)
+* [Sprint 0](https://github.com/Alke-Games/Dauphine/wiki/Sprint-0)
